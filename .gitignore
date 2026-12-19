@@ -1,0 +1,18 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+.data/
+
+exports/
+release/
+.design-backup/
+__you can send it__.txt
+__you can send it__ (code only).txt
+*.exe
+talk-userdata*/
+

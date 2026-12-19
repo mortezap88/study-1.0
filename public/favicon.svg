@@ -1,0 +1,20 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g1-top" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+    <linearGradient id="g1-stem" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1D4ED8"/>
+      <stop offset="38%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" rx="44" fill="#0F172A"/>
+  <!-- Vertical Ribbon Stem -->
+  <path d="M84 62 C84 62 116 62 116 62 L116 146 C116 155 109 162 100 162 C91 162 84 155 84 146 Z" fill="url(#g1-stem)"/>
+  <!-- Overlap shadow -->
+  <rect x="84" y="74" width="32" height="14" fill="#0F172A" opacity="0.38"/>
+  <!-- Top Ribbon Crossbar -->
+  <path d="M44 62 C44 52 52 44 62 44 L138 44 C148 44 156 52 156 62 C156 72 148 78 138 78 L62 78 C52 78 44 72 44 62 Z" fill="url(#g1-top)"/>
+</svg>
